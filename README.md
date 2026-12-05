@@ -4,3 +4,5 @@ To run the inference pipeline or the Gradio app, make sure you have downloaded o
 - `industrial_picasso_epoch_30.pth`
 
 You can also obtain these weights by running `Practicum_Artist_Style_Transformer.ipynb`.
+
+Generate stylized artworks using `Practicum_Inference_Demo.ipynb` and place the downloaded `.jpg` outputs into the `test_images` of `Artistic_Style_Attribution` to evaluate their predicted artist styles.
